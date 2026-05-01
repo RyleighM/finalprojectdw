@@ -1,0 +1,53 @@
+@charset "UTF-8";
+ul {
+    margin: 0;
+    padding: 0;
+    list-style-type: none;
+    overflow: hidden;
+    background-color: #5c9ead;
+}
+li {
+    float: left;
+}
+li a {
+    display: block;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    text-decoration: none;
+}
+li a:hover:not(.active) {
+    background-color: #326273;
+}
+.active {
+    background-color: #e39774;
+}
+body div {
+    margin-left: 15%;
+    width: 70%;
+    background-color: #F5E9E2;
+}
+body {
+    background-color: #1C1D21;
+}
+.toppic {
+}
+.toppic img {
+    width: 30%;
+    height: 50%;
+}
+.mepic {
+}
+.mepic img {
+    width: 30%;
+    height: 50%;
+}
+footer {
+    text-align: center;
+}
+.willow {
+}
+.willow img {
+    width: 50%;
+    height: 30%;
+}
